@@ -1,0 +1,118 @@
+V "GNAT Lib v15"
+A -O2
+A -gnat95
+P ZX
+
+RN
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DYNAMIC_SIZED_OBJECTS
+
+U pak_mapa%b		pak_mapa.adb		36b66df9 NE OO PK IU
+W ada%s			ada.ads			ada.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W pak_interfaz%s	pak_interfaz.adb	pak_interfaz.ali
+
+U pak_mapa%s		pak_mapa.ads		3eaf2108 EE NE OO PK IU
+W pak_tipos%s		pak_tipos.adb		pak_tipos.ali
+
+D ada.ads		20250808065140 76789da1 ada%s
+D a-except.ads		20250808065140 e7970cd9 ada.exceptions%s
+D a-inteio.ads		20250808065140 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20250808065140 40018c65 ada.io_exceptions%s
+D a-stream.ads		20250808065140 17477cbd ada.streams%s
+D a-string.ads		20250808065140 90ac6797 ada.strings%s
+D a-sttebu.ads		20250808065140 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250808065140 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250808065140 fbca0ad5 ada.tags%s
+D a-textio.ads		20250808065140 34ef47de ada.text_io%s
+D a-tiinio.ads		20250808065140 76699c8f ada.text_io.integer_io%s
+D a-unccon.ads		20250808065140 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20250808065140 9111f9c1 interfaces%s
+D i-cstrea.ads		20250808065140 ffd01b9d interfaces.c_streams%s
+D pak_interfaz.ads	20260516202046 d2faa5bb pak_interfaz%s
+D pak_mapa.ads		20260516191820 d95e6952 pak_mapa%s
+D pak_mapa.adb		20260516201323 ffb66f6a pak_mapa%b
+D pak_tipos.ads		20260516202043 e7f1485a pak_tipos%s
+D system.ads		20250808065140 14286b0f system%s
+D s-crtl.ads		20250808065140 beb39b9e system.crtl%s
+D s-exctab.ads		20250808065140 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250808065140 dc5161d4 system.file_control_block%s
+D s-parame.ads		20250808065140 3597fc11 system.parameters%s
+D s-putima.ads		20250808065140 17291fe4 system.put_images%s
+D s-secsta.ads		20250808065140 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250808065140 5d88fdea system.soft_links%s
+D s-stache.ads		20250808065140 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20250808065140 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250808065140 ccded4e8 system.storage_elements%s
+D s-traent.ads		20250808065140 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250808065140 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20250808065140 d9032363 system.wch_con%s
+G a e
+G c Z s b [p_dibujar_mapa_espana pak_mapa 6 14 none]
+G c Z s b [p_dibujar_leyenda pak_mapa 8 14 none]
+G c Z b b [Tt_matriz_mapaBIP pak_mapa 7 4 none]
+G c Z b b [f_crear_mapa_vacio pak_mapa 9 13 none]
+G c Z b b [p_aplicar_silueta_espana pak_mapa 15 14 none]
+G c Z b b [p_colocar_base pak_mapa 62 14 none]
+G c Z b b [p_imprimir_mapa pak_mapa 82 14 none]
+G r c none [p_dibujar_mapa_espana pak_mapa 6 14 none] [p_escribir_separador pak_interfaz 15 14 none]
+G r c none [p_imprimir_mapa pak_mapa 82 14 none] [p_escribir_separador pak_interfaz 15 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 17|1r6 2r6 86r10 88r13 90r10 107r7 108r7 109r7 110r7
+X 3 a-inteio.ads
+18K13*Integer_Text_IO[11|46] 17|2w10
+X 10 a-textio.ads
+58K13*Text_IO 785e16 17|1w10 86r14 88r17 90r14 107r11 108r11 109r11 110r11
+433U14*Put 17|88s25
+515U14*Put 17|86s22
+565U14*Put_Line 17|90s22 107s19 108s19 109s19 110s19
+X 15 pak_interfaz.ads
+3K9*PAK_INTERFAZ 40e17 17|3w6 84r7 92r7
+15U14*P_ESCRIBIR_SEPARADOR 17|84s20 92s20
+X 16 pak_mapa.ads
+4K9*PAK_MAPA 10l5 10e13 17|5b14 113l5 113t13
+6U14*P_DIBUJAR_MAPA_ESPANA 6>37 17|95b14 103l8 103t29
+6a37 P_BASES{18|46A9} 17|95b37 99r18 100r34
+8U14*P_DIBUJAR_LEYENDA 17|105b14 111l8 111t25
+X 17 pak_mapa.adb
+7A9 T_MATRIZ_MAPA(character)<integer><integer> 9r39 10r16 15r56 63r23 82r40
+. 96r16
+9V13 F_CREAR_MAPA_VACIO{7A9} 9b13 13l8 13t26 96s33
+10a7 V_MAPA{7A9} 12r14
+15U14 P_APLICAR_SILUETA_ESPANA 15b14 15=40 60l8 60t32 98s7
+15a40 P_MAPA{7A9} 56m16
+16A12 T_FILA_TEXTO(character)<integer> 18r49 19r21 27r54
+18V16 F_FILA{16A12} 18b16 18>24 25l11 25t17 30s10 31s10 32s10 33s10 34s10
+. 35s10 36s10 37s10 38s10 39s10 40s10 41s10 42s10 43s10 44s10 45s10 46s10
+. 47s10 48s10 49s10 50s10 51s10
+18a24 P_TEXTO{string} 21r39 22r31 22r40
+19a10 V_RESULT{16A12} 22m13 24r17
+21i14 V_I{integer} 22r23 22r56
+27A12 T_SILUETA(16A12)<integer> 29r28
+29a7 V_SILUETA{27A12} 55r16
+53i11 V_F{integer} 55r27 56r24
+54i14 V_C{integer} 55r33 56r29
+62U14 P_COLOCAR_BASE 62b14 63=7 64>7 80l8 80t22 100s10
+63a7 P_MAPA{7A9} 74r13 75m13 77m13
+64r7 P_BASE{18|30R9} 68r10 69r18 70r18 73r49 74r21 74r34 75r21 75r34 77r21
+. 77r34
+66e7 V_MARCADOR{character} 72m10 75r53
+82U14 P_IMPRIMIR_MAPA 82b14 82>31 93l8 93t23 102s7
+82a31 P_MAPA{7A9} 88r30
+85i11 V_F{integer} 88r38
+87i14 V_C{integer} 88r43
+96a7 V_MAPA{7A9} 98m33 98r33 100m26 100r26 102r24
+99i11 V_I{integer} 100r43
+X 18 pak_tipos.ads
+4K9*PAK_TIPOS 16|1w6 2r5 18|52e14
+8N4*C_FILAS_MAPA 17|7r38 27r37 53r23 68r30 85r23
+9N4*C_COLUMNAS_MAPA 17|7r57 16r40 21r55 54r26 69r41 87r26
+30R9*T_BASE_MILITAR 17|64r16 18|44e14
+31i7*ID{positive} 17|70r25 73r56
+34i7*FILA{positive} 17|68r17 74r28 75r28 77r28
+35i7*COLUMNA{positive} 17|69r25 74r41 75r41 77r41
+46A9*T_VECTOR_BASES(30R9)<integer> 16|6r47 17|95r47
+

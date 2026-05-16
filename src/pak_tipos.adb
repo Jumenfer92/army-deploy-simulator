@@ -1,0 +1,19 @@
+package body PAK_TIPOS is
+
+   function F_TOTAL_EFECTIVOS (P_BASE : T_BASE_MILITAR) return Natural is
+   begin
+      return P_BASE.EFECTIVOS_INFANTERIA
+        + P_BASE.EFECTIVOS_ARTILLERIA
+        + P_BASE.EFECTIVOS_INGENIEROS
+        + P_BASE.EFECTIVOS_LOGISTICA;
+   end F_TOTAL_EFECTIVOS;
+
+   function F_TOTAL_VEHICULOS (P_BASE : T_BASE_MILITAR) return Natural is
+   begin
+      return P_BASE.VEHICULOS_TANQUE
+        + P_BASE.VEHICULOS_BLINDADO
+        + P_BASE.VEHICULOS_TRANSPORTE
+        + P_BASE.VEHICULOS_ARTILLADO;
+   end F_TOTAL_VEHICULOS;
+
+end PAK_TIPOS;

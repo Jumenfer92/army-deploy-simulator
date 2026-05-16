@@ -1,0 +1,114 @@
+V "GNAT Lib v15"
+A -O2
+A -gnat95
+P ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLICIT_LOOPS
+
+U pak_bitacora%b	pak_bitacora.adb	1886e3cd NE OO PK IU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W pak_interfaz%s	pak_interfaz.adb	pak_interfaz.ali
+
+U pak_bitacora%s	pak_bitacora.ads	3fbc4f5b EE NE OO PK IU
+
+D ada.ads		20250808065140 76789da1 ada%s
+D a-except.ads		20250808065140 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20250808065140 40018c65 ada.io_exceptions%s
+D a-stream.ads		20250808065140 17477cbd ada.streams%s
+D a-string.ads		20250808065140 90ac6797 ada.strings%s
+D a-sttebu.ads		20250808065140 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250808065140 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250808065140 fbca0ad5 ada.tags%s
+D a-textio.ads		20250808065140 34ef47de ada.text_io%s
+D a-unccon.ads		20250808065140 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20250808065140 9111f9c1 interfaces%s
+D i-cstrea.ads		20250808065140 ffd01b9d interfaces.c_streams%s
+D pak_bitacora.ads	20260516202017 3fbc4f5b pak_bitacora%s
+D pak_bitacora.adb	20260516202042 c12f4ef3 pak_bitacora%b
+D pak_interfaz.ads	20260516202046 d2faa5bb pak_interfaz%s
+D system.ads		20250808065140 14286b0f system%s
+D s-crtl.ads		20250808065140 beb39b9e system.crtl%s
+D s-exctab.ads		20250808065140 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250808065140 dc5161d4 system.file_control_block%s
+D s-parame.ads		20250808065140 3597fc11 system.parameters%s
+D s-putima.ads		20250808065140 17291fe4 system.put_images%s
+D s-secsta.ads		20250808065140 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250808065140 5d88fdea system.soft_links%s
+D s-stache.ads		20250808065140 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20250808065140 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250808065140 ccded4e8 system.storage_elements%s
+D s-traent.ads		20250808065140 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250808065140 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20250808065140 d9032363 system.wch_con%s
+G a e
+G c Z s b [p_registrar_evento pak_bitacora 8 14 none]
+G c Z s b [p_mostrar_ultimos_eventos pak_bitacora 10 14 none]
+G c Z s b [p_limpiar_bitacora pak_bitacora 12 14 none]
+G c Z b b [t_lineaIP pak_bitacora 6 9 none]
+G c Z b b [Tt_bufferBIP pak_bitacora 11 4 none]
+G c Z b b [p_anadir_linea pak_bitacora 13 14 none]
+G r c none [p_registrar_evento pak_bitacora 8 14 none] [p_escribir_error pak_interfaz 17 14 none]
+G r c none [p_mostrar_ultimos_eventos pak_bitacora 10 14 none] [p_escribir_titulo pak_interfaz 13 14 none]
+G r c none [p_mostrar_ultimos_eventos pak_bitacora 10 14 none] [p_escribir_linea pak_interfaz 11 14 none]
+G r c none [p_limpiar_bitacora pak_bitacora 12 14 none] [p_escribir_exito pak_interfaz 19 14 none]
+G r c none [p_limpiar_bitacora pak_bitacora 12 14 none] [p_escribir_error pak_interfaz 17 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 14|1r6 27r19 30r10 30r39 32r15 33r13 33r44 35r7 36r7 43r19
+. 51r10 51r39 53r15 58r17 59r10 67r7 73r13 79r19 81r7 81r38 82r7
+X 9 a-textio.ads
+58K13*Text_IO 785e16 14|1w10 27r23 30r14 30r43 32r19 33r17 33r48 35r11 36r11
+. 43r23 51r14 51r43 53r19 58r21 59r14 67r11 73r17 79r23 81r11 81r42 82r11
+67P9*File_Type 14|27r31 43r31 79r31
+69n23*In_File{69E9} 14|51r51
+69n32*Out_File{69E9} 14|33r56 81r50
+69n42*Append_File{69E9} 14|30r51
+99U14*Create 14|33s25 81s19
+115U14*Open 14|30s22 51s22
+131U14*Close 14|36s19 67s19 82s19
+341V13*End_Of_File{boolean} 14|58s29
+521U14*Get_Line 14|59s22
+555U14*Put_Line 14|35s19
+565U14*Put_Line 14|73s25
+601X4*Name_Error 14|32r27 53r27
+X 13 pak_bitacora.ads
+3K9*PAK_BITACORA 14l5 14e17 14|4b14 89l5 89t17
+5a4*C_ARCHIVO_BITACORA{string} 14|30r64 33r66 51r60 81r60
+6N4*C_MAX_LINEAS_MOSTRAR 14|11r33 62r26
+8U14*P_REGISTRAR_EVENTO 8>34 14|26b14 40l8 40t26
+8a34 P_TEXTO{string} 14|26b34 35r47
+10U14*P_MOSTRAR_ULTIMOS_EVENTOS 14|42b14 76l8 76t33
+12U14*P_LIMPIAR_BITACORA 14|78b14 87l8 87t26
+X 14 pak_bitacora.adb
+6R9 T_LINEA 9e14 11r58
+7a7*TEXTO{string} 19m20 21m23 46m43 73r50
+8i7*LONG{natural} 18m20 20r23 21r48 22r67 46m69 73r77
+11A9 T_BUFFER(6R9)<integer> 13r48 46r19
+13U14 P_ANADIR_LINEA 13b14 13=30 13>58 24l8 24t22 61s13
+13a30 P_BUFFER{11A9} 15r31 16m10 16r28 18m7 19m7 20r10 21m10 21r35 22r54
+13a58 P_TEXTO{string} 18r41 22r12 22r21 22r38
+15i11 V_I{integer} 16r20 16r38
+27p7 V_ARCHIVO{9|67P9} 30m28 30r28 33m33 33r33 35r29 36m26 36r26
+43p7 V_ARCHIVO{9|67P9} 51m28 51r28 58r42 59r32 67m26 67r26
+44a7 V_LINEA{string} 59m43 61r39
+45i7 V_ULTIMO{natural} 59m52 60r13 61r53
+46a7 V_BUFFER{11A9} 61m29 61r29 73r35 73r62
+47i7 V_TOTAL{natural} 62r16 63m16 63r27 69r10 72r26
+72i14 V_I{integer} 73r45 73r72
+79p7 V_ARCHIVO{9|67P9} 81m27 81r27 82m26 82r26
+X 15 pak_interfaz.ads
+3K9*PAK_INTERFAZ 14|2w6 39r10 49r7 54r13 70r10 83r7 86r10 15|40e17
+11U14*P_ESCRIBIR_LINEA 14|54s26 70s23
+13U14*P_ESCRIBIR_TITULO 14|49s20
+17U14*P_ESCRIBIR_ERROR 14|39s23 86s23
+19U14*P_ESCRIBIR_EXITO 14|83s20
+

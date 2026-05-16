@@ -1,0 +1,175 @@
+V "GNAT Lib v15"
+M P W=b
+A -O2
+A -gnat95
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_DEFAULT_INITIALIZATION
+
+U despliegue_tanques%b	despliegue_tanques.adb	2217fe6c NE OO SU IU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W pak_bases%s		pak_bases.adb		pak_bases.ali
+W pak_bitacora%s	pak_bitacora.adb	pak_bitacora.ali
+W pak_interfaz%s	pak_interfaz.adb	pak_interfaz.ali
+W pak_mapa%s		pak_mapa.adb		pak_mapa.ali
+W pak_simulador%s	pak_simulador.adb	pak_simulador.ali
+W pak_tipos%s		pak_tipos.adb		pak_tipos.ali
+
+D ada.ads		20250808065140 76789da1 ada%s
+D a-except.ads		20250808065140 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20250808065140 40018c65 ada.io_exceptions%s
+D a-stream.ads		20250808065140 17477cbd ada.streams%s
+D a-string.ads		20250808065140 90ac6797 ada.strings%s
+D a-sttebu.ads		20250808065140 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250808065140 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250808065140 fbca0ad5 ada.tags%s
+D a-textio.ads		20250808065140 34ef47de ada.text_io%s
+D a-unccon.ads		20250808065140 0e9b276f ada.unchecked_conversion%s
+D despliegue_tanques.adb  20260516202129 6a8de3ba despliegue_tanques%b
+D interfac.ads		20250808065140 9111f9c1 interfaces%s
+D i-cstrea.ads		20250808065140 ffd01b9d interfaces.c_streams%s
+D pak_bases.ads		20260516202044 c0eaa032 pak_bases%s
+D pak_bitacora.ads	20260516202017 3fbc4f5b pak_bitacora%s
+D pak_interfaz.ads	20260516202046 d2faa5bb pak_interfaz%s
+D pak_mapa.ads		20260516191820 d95e6952 pak_mapa%s
+D pak_simulador.ads	20260516191821 6f7631d2 pak_simulador%s
+D pak_tipos.ads		20260516202043 e7f1485a pak_tipos%s
+D system.ads		20250808065140 14286b0f system%s
+D s-crtl.ads		20250808065140 beb39b9e system.crtl%s
+D s-exctab.ads		20250808065140 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250808065140 dc5161d4 system.file_control_block%s
+D s-parame.ads		20250808065140 3597fc11 system.parameters%s
+D s-putima.ads		20250808065140 17291fe4 system.put_images%s
+D s-secsta.ads		20250808065140 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250808065140 5d88fdea system.soft_links%s
+D s-stache.ads		20250808065140 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20250808065140 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250808065140 ccded4e8 system.storage_elements%s
+D s-traent.ads		20250808065140 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250808065140 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20250808065140 d9032363 system.wch_con%s
+G a e
+G c Z b b [despliegue_tanques standard 17 11 none]
+G r s Tt_vector_basesB [despliegue_tanques standard 17 11 none] [Tt_vector_basesBIP pak_tipos 46 4 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_inicializar_terminal pak_interfaz 5 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_inicializar_bases pak_bases 6 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_registrar_evento pak_bitacora 8 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_limpiar_pantalla pak_interfaz 9 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_escribir_titulo pak_interfaz 13 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_escribir_linea pak_interfaz 11 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_escribir_separador pak_interfaz 15 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [f_leer_entero pak_interfaz 23 13 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_dibujar_mapa_espana pak_mapa 6 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_dibujar_leyenda pak_mapa 8 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_listar_bases pak_bases 10 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_listar_bases_con_capacidad pak_bases 12 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [f_leer_opcion_menu pak_interfaz 26 13 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_despliegar_efectivo pak_bases 21 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_escribir_exito pak_interfaz 19 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_escribir_error pak_interfaz 17 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_despliegar_vehiculo pak_bases 28 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [f_obtener_base pak_bases 14 13 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_mostrar_estado_base pak_bases 35 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_mostrar_resumen_fuerzas pak_bases 37 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_simular_despliegue_operativo pak_simulador 6 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_simular_redespliegue_tanques pak_simulador 8 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_ejecutar_ejemplo pak_simulador 10 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_exportar_informe pak_bases 39 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_reiniciar_despliegue pak_bases 8 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_mostrar_alertas_capacidad pak_bases 45 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_comparar_bases pak_bases 47 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_mostrar_ultimos_eventos pak_bitacora 10 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_mostrar_ayuda_sistema pak_interfaz 38 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_pausa pak_interfaz 21 14 none]
+G r c none [despliegue_tanques standard 17 11 none] [p_restaurar_terminal pak_interfaz 7 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 11|5r6
+X 9 a-textio.ads
+58K13*Text_IO 785e16 11|5w10
+X 11 despliegue_tanques.adb
+17U11*DESPLIEGUE_TANQUES 17b11 174l5 174t23
+19a4 V_BASES{19|46A9} 51r23 57m30 57r30 72r23 78m30 78r30 89r23 91r46 98r23
+. 104r28 118r39 120r32 122r46 130r43 132m48 132r48 134m48 134r48 136m36 136r36
+. 138r36 140m40 142r45 150r36 164m25
+20b4 V_SALIR{boolean} 111r17 151m16 156r17
+22U14 P_MOSTRAR_MENU 22b14 42l8 42t22 113s10
+44U14 P_MENU_DESPLIEGAR_EFECTIVOS 44b14 63l8 63t35 124s16
+45i7 V_ID{positive} 52m7 57r39
+46e7 V_TIPO{19|14E9} 55m7 57r45
+47i7 V_CANT{natural} 56m7 57r53
+48i7 V_OPC_TIPO{positive} 54m7 55r38
+49b7 V_OK{boolean} 57m61 58r10
+65U14 P_MENU_DESPLIEGAR_VEHICULOS 65b14 84l8 84t35 126s16
+66i7 V_ID{positive} 73m7 78r39
+67e7 V_TIPO{19|21E9} 76m7 78r45
+68i7 V_CANT{natural} 77m7 78r53
+69i7 V_OPC_TIPO{positive} 75m7 76r38
+70b7 V_OK{boolean} 78m61 79r10
+86U14 P_MENU_ESTADO_BASE 86b14 92l8 92t26 128s16
+87i7 V_ID{positive} 90m7 91r55
+94U14 P_MENU_COMPARAR_BASES 94b14 106l8 106t29 144s16
+95i7 V_ID_A{positive} 99m7 101r10 104r37
+96i7 V_ID_B{positive} 100m7 101r19 104r45
+108U14 P_EJECUTAR_BUCLE_PRINCIPAL 108b14 160l8 160t34 166s4
+109i7 V_OPCION{integer} 114m10 116r15 156r29
+X 14 pak_bases.ads
+4K9*PAK_BASES 11|8w6 13r5 14|50e14
+6U14*P_INICIALIZAR_BASES 11|164s4
+8U14*P_REINICIAR_DESPLIEGUE 11|140s16
+10U14*P_LISTAR_BASES 11|51s7 72s7 89s7 98s7 120s16
+12U14*P_LISTAR_BASES_CON_CAPACIDAD 11|122s16
+14V13*F_OBTENER_BASE{19|30R9} 11|91s30
+21U14*P_DESPLIEGAR_EFECTIVO 11|57s7
+28U14*P_DESPLIEGAR_VEHICULO 11|78s7
+35U14*P_MOSTRAR_ESTADO_BASE 11|91s7
+37U14*P_MOSTRAR_RESUMEN_FUERZAS 11|130s16
+39U14*P_EXPORTAR_INFORME 11|138s16 150s16
+45U14*P_MOSTRAR_ALERTAS_CAPACIDAD 11|142s16
+47U14*P_COMPARAR_BASES 11|104s10
+X 15 pak_bitacora.ads
+3K9*PAK_BITACORA 11|11w6 146r16 165r4 15|14e17
+8U14*P_REGISTRAR_EVENTO 11|165s17
+10U14*P_MOSTRAR_ULTIMOS_EVENTOS 11|146s29
+X 16 pak_interfaz.ads
+3K9*PAK_INTERFAZ 11|7w6 24r7 25r7 26r7 27r7 28r7 29r7 30r7 31r7 32r7 33r7
+. 34r7 35r7 36r7 37r7 38r7 39r7 40r7 41r7 52r25 53r7 54r21 56r26 59r10 61r10
+. 73r25 74r7 75r21 77r26 80r10 82r10 90r25 99r27 100r27 102r10 112r10 114r22
+. 148r16 153r16 157r13 163r4 167r4 168r4 169r4 172r7 16|40e17
+5U14*P_INICIALIZAR_TERMINAL 11|163s17
+7U14*P_RESTAURAR_TERMINAL 11|169s17 172s20
+9U14*P_LIMPIAR_PANTALLA 11|112s23 167s17
+11U14*P_ESCRIBIR_LINEA 11|25s20 26s20 27s20 28s20 29s20 30s20 31s20 32s20
+. 33s20 34s20 35s20 36s20 37s20 38s20 39s20 40s20 53s20 74s20 168s17
+13U14*P_ESCRIBIR_TITULO 11|24s20
+15U14*P_ESCRIBIR_SEPARADOR 11|41s20
+17U14*P_ESCRIBIR_ERROR 11|61s23 82s23 102s23 153s29
+19U14*P_ESCRIBIR_EXITO 11|59s23 80s23
+21U14*P_PAUSA 11|157s26
+23V13*F_LEER_ENTERO{integer} 11|52s38 56s39 73s38 77s39 90s38 99s40 100s40
+. 114s35
+26V13*F_LEER_OPCION_MENU{positive} 11|54s34 75s34
+38U14*P_MOSTRAR_AYUDA_SISTEMA 11|148s29
+X 17 pak_mapa.ads
+4K9*PAK_MAPA 11|9w6 14r5 17|10e13
+6U14*P_DIBUJAR_MAPA_ESPANA 11|118s16
+8U14*P_DIBUJAR_LEYENDA 11|119s16
+X 18 pak_simulador.ads
+4K9*PAK_SIMULADOR 11|10w6 15r5 18|12e18
+6U14*P_SIMULAR_DESPLIEGUE_OPERATIVO 11|132s16
+8U14*P_SIMULAR_REDESPLIEGUE_TANQUES 11|134s16
+10U14*P_EJECUTAR_EJEMPLO 11|136s16
+X 19 pak_tipos.ads
+4K9*PAK_TIPOS 11|6w6 12r5 19|52e14
+6N4*C_MAX_BASES 11|52r72 73r72 90r72 99r73 100r73
+14E9*T_TIPO_EFECTIVO 11|46r20 55r17 19|19e5
+21E9*T_TIPO_VEHICULO 11|67r20 76r17 19|26e5
+46A9*T_VECTOR_BASES(30R9)<integer> 11|19r14
+
